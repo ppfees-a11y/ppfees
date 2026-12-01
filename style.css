@@ -24,3 +24,14 @@ html[data-theme="dark"] .error{color:#ffabab}
 html[data-theme="dark"] .bar-track,html[data-theme="dark"] .stacked{background:#394a60}
 html[data-theme="dark"] .bar-fill{background:#78b3ff}
 html[data-theme="dark"] #theme-toggle{background:#293c56;color:#eaf3ff;border-color:#7892b4}
+
+/* Explicit light palette, including site chrome */
+html[data-theme="light"]{color-scheme:light;background:#fff}
+html[data-theme="light"] body{background:#fff;color:#18243a}
+html[data-theme="light"] header,html[data-theme="light"] footer{background:#f1f5f9;color:#18243a;border-block:1px solid #dce5f0}
+html[data-theme="light"] header a,html[data-theme="light"] footer a{color:#164b91}
+html[data-theme="light"] .card{background:#f8fafc}
+html[data-theme="light"] input,html[data-theme="light"] select,html[data-theme="light"] textarea{background:#fff;color:#18243a}
+html[data-theme="dark"] body{background:#101114}
+html[data-theme="dark"] header,html[data-theme="dark"] footer{background:#08090b}
+html[data-theme="dark"] .card,html[data-theme="dark"] table{background:#202328}
