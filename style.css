@@ -5,3 +5,22 @@
 .return-link{margin:1rem 0 1.5rem;font-weight:700}.return-link a{display:inline-block;padding:.6rem .9rem;border:1px solid currentColor;border-radius:8px;text-decoration:none}.return-link a:hover{text-decoration:underline}
 
 nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:5px;font-weight:700}textarea{width:100%;font:inherit;padding:12px;border:1px solid #9caec6;border-radius:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e6a23c;outline-offset:3px}
+
+/* Persistent accessible theme switch */
+#theme-toggle{display:inline-block;margin:12px 0 0;padding:7px 14px;background:#eaf3ff;color:#10294d;border:1px solid #a9c4e8;font-size:15px;line-height:1.5}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#101827;color:#e4edf8}
+html[data-theme="dark"] header,html[data-theme="dark"] footer{background:#0b1220;color:#e4edf8}
+html[data-theme="dark"] a{color:#9bc8ff}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] .result strong{color:#c5ddff}
+html[data-theme="dark"] .lead,html[data-theme="dark"] .muted,html[data-theme="dark"] small,html[data-theme="dark"] .chart-hint{color:#b6c8df}
+html[data-theme="dark"] .card,html[data-theme="dark"] table{background:#19263a;border-color:#3b4c63}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#101827;color:#edf4ff;border-color:#647b98}
+html[data-theme="dark"] .result,html[data-theme="dark"] .chart-panel{background:#202f45;border-color:#526c90}
+html[data-theme="dark"] .pill,html[data-theme="dark"] th{background:#293c56;color:#d4e7ff}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-color:#465a75}
+html[data-theme="dark"] .notice{background:#382e1c;color:#ffe6af}
+html[data-theme="dark"] .error{color:#ffabab}
+html[data-theme="dark"] .bar-track,html[data-theme="dark"] .stacked{background:#394a60}
+html[data-theme="dark"] .bar-fill{background:#78b3ff}
+html[data-theme="dark"] #theme-toggle{background:#293c56;color:#eaf3ff;border-color:#7892b4}
